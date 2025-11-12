@@ -1,0 +1,148 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:WA-IN-{#####}",
+ "creation": "2025-11-12 12:35:00.014311",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "message_id",
+  "from",
+  "wa_id",
+  "name1",
+  "section_break_jrhk",
+  "message_type",
+  "message_text",
+  "media_url",
+  "media_id",
+  "media_mime_type",
+  "caption",
+  "section_break_gorj",
+  "timestamp",
+  "status",
+  "raw_json",
+  "section_break_xpte",
+  "reply_sent",
+  "reply_message_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "message_id",
+   "fieldtype": "Data",
+   "label": "Message ID",
+   "unique": 1
+  },
+  {
+   "fieldname": "from",
+   "fieldtype": "Data",
+   "label": "From"
+  },
+  {
+   "fieldname": "wa_id",
+   "fieldtype": "Data",
+   "label": "WA ID"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "section_break_jrhk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "message_type",
+   "fieldtype": "Select",
+   "label": "Message Type",
+   "options": "text\nimage\ndocument\naudio\nvideo\nlocation\ncontacts\ntemplate\nbutton, interactive"
+  },
+  {
+   "fieldname": "message_text",
+   "fieldtype": "Long Text",
+   "label": "Message Text"
+  },
+  {
+   "fieldname": "media_url",
+   "fieldtype": "Data",
+   "label": "Media URL"
+  },
+  {
+   "fieldname": "media_id",
+   "fieldtype": "Data",
+   "label": "Media ID"
+  },
+  {
+   "fieldname": "media_mime_type",
+   "fieldtype": "Data",
+   "label": "Media MIME Type"
+  },
+  {
+   "fieldname": "caption",
+   "fieldtype": "Text",
+   "label": "Caption"
+  },
+  {
+   "fieldname": "section_break_gorj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "timestamp",
+   "fieldtype": "Datetime",
+   "label": "Timestamp"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "New\nRead\nReplied\nArchived"
+  },
+  {
+   "fieldname": "raw_json",
+   "fieldtype": "JSON",
+   "label": "Raw JSON"
+  },
+  {
+   "fieldname": "section_break_xpte",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "reply_sent",
+   "fieldtype": "Check",
+   "label": "Reply Sent"
+  },
+  {
+   "fieldname": "reply_message_id",
+   "fieldtype": "Data",
+   "label": "Reply Message ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-12 13:07:00.789529",
+ "modified_by": "Administrator",
+ "module": "Whatsapp Integration",
+ "name": "WhatsApp Incoming Message",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
